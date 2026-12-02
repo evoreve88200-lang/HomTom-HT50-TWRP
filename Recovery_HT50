@@ -23,7 +23,7 @@ The recovery has been built and adapted for the MediaTek MT6737M platform.
 | Chipset | MediaTek MT6737M |
 | Platform | MT6737M |
 | Architecture | ARM64 hardware / ARM32 recovery environment |
-| Stock Android | Android 7.0 |
+| Stock Android | Android 11.0 |
 | Recovery | WINORDZ TWRP 3.7.0.11 |
 
 ## Features
