@@ -3,16 +3,16 @@
 ![TWRP](https://img.shields.io/badge/Recovery-TWRP_3.7.0.11-blue)
 ![Device](https://img.shields.io/badge/Device-HOMTOM_HT50-orange)
 ![Platform](https://img.shields.io/badge/Platform-MediaTek_MT6737M-green)
-![Architecture](https://img.shields.io/badge/Architecture-ARM32-informational)
+![Android](https://img.shields.io/badge/Android-11.0-blue)
 ![Status](https://img.shields.io/badge/Status-Community_Project-success)
 
 ## About the project
 
 **WINORDZ TWRP 3.7.0.11** is an unofficial custom recovery developed specifically for the **HOMTOM HT50** smartphone.
 
-This project aims to provide an improved recovery environment, allowing users and Android developers to manage their device, install custom ROMs, create backups and perform advanced maintenance operations.
+Based on the TWRP 3.7.0.11 recovery environment, this project provides a modern recovery solution adapted to the MediaTek MT6737M platform.
 
-The recovery has been built and adapted for the MediaTek MT6737M platform.
+The project is developed with Android 11.0 recovery sources and device-specific configurations.
 
 ## Device specifications
 
@@ -22,65 +22,71 @@ The recovery has been built and adapted for the MediaTek MT6737M platform.
 | Manufacturer | HOMTOM |
 | Chipset | MediaTek MT6737M |
 | Platform | MT6737M |
-| Architecture | ARM64 hardware / ARM32 recovery environment |
-| Stock Android | Android 11.0 |
-| Recovery | WINORDZ TWRP 3.7.0.11 |
+| Hardware architecture | ARM64 |
+| Recovery environment | ARM32 |
+| Android recovery base | Android 11.0 |
+| Recovery version | WINORDZ TWRP 3.7.0.11 |
 
 ## Features
 
-- Custom TWRP recovery.
-- Touchscreen recovery interface.
+- TWRP 3.7.0.11 custom recovery.
+- Touchscreen interface.
 - ZIP package installation.
 - Partition backup and restoration.
-- Data, Cache and System management.
+- System, Data and Cache management.
 - ADB support.
 - Advanced recovery tools.
-- Custom device configuration.
-- Adapted for HOMTOM HT50 partitions.
+- Custom HOMTOM HT50 device configuration.
+- MediaTek MT6737M compatibility.
 
 ## Project goals
 
-The objective of WINORDZ is to give the HOMTOM HT50 a new development environment and make custom Android development more accessible.
+The goal of WINORDZ is to provide the HOMTOM HT50 community with a modern custom recovery and a foundation for Android custom ROM development.
 
-This project also serves as a foundation for future custom ROM development and testing.
+## Download
+
+<badge color="success">Official release available</badge>
+
+**WINORDZ TWRP 3.7.0.11 – HOMTOM HT50**
+
+Download the recovery from the official GitHub Releases page:
+
+https://github.com/evoreve88200-lang/TWRP_HT50_3.7.0_11/releases/tag/TWRP_HT50_Homtom
 
 ## Installation
 
-**Important:** Flashing a custom recovery can damage your device if performed incorrectly.
+1. Download the recovery image from GitHub Releases.
+2. Launch SP Flash Tool.
+3. Load the compatible HOMTOM HT50 scatter file.
+4. Select only the recovery partition.
+5. Choose the downloaded recovery image.
+6. Flash the recovery partition.
 
-Always make a complete backup before flashing.
-
-Use SP Flash Tool or another compatible MediaTek flashing method to install the recovery image. Make sure to select only the recovery partition.
-
-## Downloads
-
-The official recovery image and project files will be published in the GitHub Releases section.
-
-**GitHub Releases:** https://github.com/
+**Warning:** Always make a backup before flashing. Never flash partitions that are not intended for this recovery.
 
 ## Disclaimer
 
 This is an unofficial community development project.
 
-I am not responsible for bricked devices, damaged partitions, data loss or other problems resulting from improper use.
+The developer is not responsible for bricked devices, data loss, damaged partitions or any other issues resulting from improper use.
 
-Use this recovery at your own risk.
+Use at your own risk.
 
 ## Credits
 
-- TWRP Team – Team Win Recovery Project.
+- Team Win – TWRP.
 - Android Open Source Project.
-- MediaTek platform development community.
-- HOMTOM HT50 development community.
+- MediaTek development community.
+- HOMTOM HT50 community.
 
 ## Developer
 
 **WINORDZ**
 
-Independent Android development project.
+Independent Android development.
 
-Dedicated to custom recoveries, Android systems and device development.
+Custom Recoveries | Android ROMs | MediaTek Development
 
 ---
 
-⭐ If you appreciate this project, consider giving the repository a star!
+⭐ If you appreciate this project, please consider starring the repository!
