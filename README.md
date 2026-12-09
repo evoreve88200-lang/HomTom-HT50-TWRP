@@ -10,7 +10,7 @@
 
 **WINORDZ TWRP 3.7.0.11** is an unofficial custom recovery developed specifically for the **HOMTOM HT50** smartphone.
 
-Based on the TWRP 3.7.0.11 recovery environment, this project provides a modern recovery solution adapted to the MediaTek MT6737M platform.
+Based on the TWRP 3.7.0.11 ,3.7.1_12 recovery environment, this project provides a modern recovery solution adapted to the MediaTek MT6737M platform.
 
 The project is developed with Android 11.0 recovery sources and device-specific configurations.
 
