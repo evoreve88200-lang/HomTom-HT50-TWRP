@@ -24,8 +24,9 @@ The project is developed with Android 11.0 recovery sources and device-specific 
 | Platform | MT6737M |
 | Hardware architecture | ARM64 |
 | Recovery environment | ARM32 |
-| Android recovery base | Android 11.0 |
+| Android recovery base | Android 11.12 |
 | Recovery version | WINORDZ TWRP 3.7.0.11 |
+| Recovery version | WINORDZ TWRP 3.7.1.12 |
 
 ## Features
 
