@@ -1,6 +1,6 @@
-# WINORDZ TWRP 3.7.0.11 – HOMTOM HT50
+# WINORDZ TWRP 3.7.1_12 – HOMTOM HT50
 
-![TWRP](https://img.shields.io/badge/Recovery-TWRP_3.7.0.11-blue)
+![TWRP](https://img.shields.io/badge/Recovery-TWRP_3.7.1_12-blue)
 ![Device](https://img.shields.io/badge/Device-HOMTOM_HT50-orange)
 ![Platform](https://img.shields.io/badge/Platform-MediaTek_MT6737M-green)
 ![Android](https://img.shields.io/badge/Android-11.0-blue)
@@ -8,9 +8,9 @@
 
 ## About the project
 
-**WINORDZ TWRP 3.7.0.11** is an unofficial custom recovery developed specifically for the **HOMTOM HT50** smartphone.
+**WINORDZ TWRP 3.7.1_12** is an unofficial custom recovery developed specifically for the **HOMTOM HT50** smartphone.
 
-Based on the TWRP 3.7.0.11 ,3.7.1_12 recovery environment, this project provides a modern recovery solution adapted to the MediaTek MT6737M platform.
+Based on the TWRP 3.7.1_12 recovery environment, this project provides a modern recovery solution adapted to the MediaTek MT6737M platform.
 
 The project is developed with Android 11.0 recovery sources and device-specific configurations.
 
@@ -24,13 +24,12 @@ The project is developed with Android 11.0 recovery sources and device-specific 
 | Platform | MT6737M |
 | Hardware architecture | ARM64 |
 | Recovery environment | ARM32 |
-| Android recovery base | Android 11.12 |
-| Recovery version | WINORDZ TWRP 3.7.0.11 |
-| Recovery version | WINORDZ TWRP 3.7.1.12 |
+| Android recovery base | Android 11.0 |
+| Recovery version | WINORDZ TWRP 3.7.1_12 |
 
 ## Features
 
-- TWRP 3.7.0.11 custom recovery.
+- TWRP 3.7.1_12 custom recovery.
 - Touchscreen interface.
 - ZIP package installation.
 - Partition backup and restoration.
@@ -48,11 +47,11 @@ The goal of WINORDZ is to provide the HOMTOM HT50 community with a modern custom
 
 <badge color="success">Official release available</badge>
 
-**WINORDZ TWRP 3.7.0.11 – HOMTOM HT50**
+**WINORDZ TWRP 3.7.1_12 – HOMTOM HT50**
 
 Download the recovery from the official GitHub Releases page:
 
-https://github.com/evoreve88200-lang/TWRP_HT50_3.7.0_11/releases/tag/TWRP_HT50_Homtom
+https://github.com/evoreve88200-lang/TWRP_HT50_3.7.1_12/releases/tag/TWRP_HT50_Homtom
 
 ## Installation
 
@@ -92,4 +91,4 @@ Custom Recoveries | Android ROMs | MediaTek Development
 
 ⭐ If y### SEO Keywords – WINORDZ TWRP HT50
 
-HOMTOM HT50, TWRP 3.7.0.11, WINORDZ TWRP, Custom Recovery, Android Recovery, Team Win Recovery Project, MediaTek MT6737M, MT6735, HOMTOM Custom Recovery, TWRP HT50, Android 7.0 Recovery, Recovery Development.ou appreciate this project, please consider starring the repository!
+HOMTOM HT50, TWRP 3.7.1_12, WINORDZ TWRP, Custom Recovery, Android Recovery, Team Win Recovery Project, MediaTek MT6737M, MT6735, HOMTOM Custom Recovery, TWRP HT50, Android 7.0 Recovery, Recovery Development.ou appreciate this project, please consider starring the repository!
