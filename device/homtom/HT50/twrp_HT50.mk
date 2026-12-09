@@ -9,3 +9,4 @@ PRODUCT_MODEL := HT50
 PRODUCT_MANUFACTURER := HOMTOM
 
 PRODUCT_CHARACTERISTICS := phone
+$(call inherit-product, vendor/homtom/HT50/vendor.mk)
