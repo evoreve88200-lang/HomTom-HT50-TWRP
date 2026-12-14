@@ -51,7 +51,7 @@ The goal of WINORDZ is to provide the HOMTOM HT50 community with a modern custom
 
 Download the recovery from the official GitHub Releases page:
 
-https://github.com/evoreve88200-lang/TWRP_HT50_3.7.1_12/releases/tag/TWRP_HT50_Homtom
+https://github.com/evoreve88200-lang/OrangeFox_Homtom_HT50
 
 ## Installation
 
